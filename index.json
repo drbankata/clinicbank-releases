@@ -8,10 +8,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Cloud-Server-Windows-1.0.0.bankupdate",
-      "sha256": "36dc7ce5d05cc6b399948a237dd4a927bbfd394ddde5c4c11cfa6c0405dd9371",
-      "size": 14811669,
+      "sha256": "6e3022ea6d8bc23abe0044f90492bbbd16ebeb1a455f7a69ad92f296a89daea7",
+      "size": 14977346,
       "built": "2026-11-30",
-      "notes": "1.0.0 re-issued: free editing, now also on the specialty pages - a When bar at the top of each page and the patient's Entries panel (change time, remove, history)."
+      "notes": "1.0.0 re-issued: dictation - speak instead of typing, prepaid minutes; the Dictate form on lab results, the vitals point and the consultation forms."
     },
     {
       "edition": "cloud",
@@ -19,10 +19,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Cloud-Windows-1.0.0.bankupdate",
-      "sha256": "f3588f72920147a03fd6d42d93ffe26b42d5dc0aeca71494253ac6639b7e6704",
-      "size": 14790868,
+      "sha256": "ce5c28642bfb30f66ea1fd3cbeaab8c73b2b0dcf4ade0b275e3ad00141f4cc2a",
+      "size": 14914198,
       "built": "2026-11-30",
-      "notes": "1.0.0 re-issued: free editing, now also on the specialty pages - a When bar at the top of each page and the patient's Entries panel (change time, remove, history)."
+      "notes": "1.0.0 re-issued: dictation - speak instead of typing, prepaid minutes; the Dictate form on lab results, the vitals point and the consultation forms."
     },
     {
       "edition": "connected-server",
@@ -30,10 +30,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Connected-Windows-1.0.0.bankupdate",
-      "sha256": "a32ced7f2c3ea0f7eb7ebe504665cc7e59a3cb3dcf39b3ccf850350142703c0d",
-      "size": 14840343,
+      "sha256": "4f368a0b6c61ab731378d876f8a6d1321ab1f7130682c57deaeb567d7b047659",
+      "size": 15002728,
       "built": "2026-11-30",
-      "notes": "1.0.0 re-issued: free editing, now also on the specialty pages - a When bar at the top of each page and the patient's Entries panel (change time, remove, history)."
+      "notes": "1.0.0 re-issued: dictation - speak instead of typing, prepaid minutes; the Dictate form on lab results, the vitals point and the consultation forms."
     },
     {
       "edition": "server",
@@ -41,10 +41,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Server-Windows-1.0.0.bankupdate",
-      "sha256": "cff796037858951dbd73b2d7d8ad35de3588c5e944a215aedc76941055010ea2",
-      "size": 14734963,
+      "sha256": "a6a77401488e79bbb87367012ca93283394cbcd57a40fa830c37dba4da299662",
+      "size": 14884203,
       "built": "2026-11-30",
-      "notes": "1.0.0 re-issued: free editing, now also on the specialty pages - a When bar at the top of each page and the patient's Entries panel (change time, remove, history)."
+      "notes": "1.0.0 re-issued: dictation - speak instead of typing, prepaid minutes; the Dictate form on lab results, the vitals point and the consultation forms."
     },
     {
       "edition": "offline",
@@ -52,10 +52,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Windows-1.0.0.bankupdate",
-      "sha256": "5828d6fb86bea5b9dc4b0cf46d95cd50dda86b4bffe715b6bc1e5025d7fa49b1",
-      "size": 14718311,
+      "sha256": "e49756bb369ca16d80679d88c71daea20d7730c1021e116e67912e19cfd05431",
+      "size": 14856469,
       "built": "2026-11-30",
-      "notes": "1.0.0 re-issued: free editing, now also on the specialty pages - a When bar at the top of each page and the patient's Entries panel (change time, remove, history)."
+      "notes": "1.0.0 re-issued: dictation - speak instead of typing, prepaid minutes; the Dictate form on lab results, the vitals point and the consultation forms."
     }
   ]
 }
