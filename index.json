@@ -1,6 +1,6 @@
 {
   "product": "clinicbank",
-  "published": "2026-11-22",
+  "published": "2026-11-30",
   "entries": [
     {
       "edition": "cloud-server",
@@ -8,10 +8,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Cloud-Server-Windows-1.0.0.bankupdate",
-      "sha256": "5050e5aa4e3bede43406f1d2f83bcb4325524ee1e9e746fbe6869404be484ec4",
-      "size": 14713738,
-      "built": "2026-11-22",
-      "notes": "1.0.0 re-issued: the Typist, attach and type a consultation's documents, and every clinic document printed with or without letterhead, saved as PDF and sent by WhatsApp or e-mail from any computer."
+      "sha256": "8c77cbb2703ddc9f8bb7c7f6a48fe39910bc35d52ebb75212918186bcc27a2bf",
+      "size": 14835612,
+      "built": "2026-11-30",
+      "notes": "1.0.0 re-issued: free editing - every entry may be given the day and time it was done, and corrected, removed and brought back; the patient's paper shows only the corrected entry; the administrator sees the history."
     },
     {
       "edition": "cloud",
@@ -19,10 +19,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Cloud-Windows-1.0.0.bankupdate",
-      "sha256": "cafd0a6c18c19a0b3a438771326d7e627adaac2b9284edcd1761581b2c6bf42b",
-      "size": 14682629,
-      "built": "2026-11-22",
-      "notes": "1.0.0 re-issued: the Typist, attach and type a consultation's documents, and every clinic document printed with or without letterhead, saved as PDF and sent by WhatsApp or e-mail from any computer."
+      "sha256": "4ae946dd2fd7a3cd780ad8017a5a981629e19e494ac46e418130b19095b6188c",
+      "size": 14775963,
+      "built": "2026-11-30",
+      "notes": "1.0.0 re-issued: free editing - every entry may be given the day and time it was done, and corrected, removed and brought back; the patient's paper shows only the corrected entry; the administrator sees the history."
     },
     {
       "edition": "connected-server",
@@ -30,10 +30,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Connected-Windows-1.0.0.bankupdate",
-      "sha256": "6c882e3399202f573ea572868ba28767a86468074225fe570cc60eebdb6b1287",
-      "size": 14731326,
-      "built": "2026-11-22",
-      "notes": "1.0.0 re-issued: the Typist, attach and type a consultation's documents, and every clinic document printed with or without letterhead, saved as PDF and sent by WhatsApp or e-mail from any computer."
+      "sha256": "aa038e4a030c28a66b6e771b4b2d9b25b93be3f58031a10191c39b4f2eb4f2a9",
+      "size": 14827438,
+      "built": "2026-11-30",
+      "notes": "1.0.0 re-issued: free editing - every entry may be given the day and time it was done, and corrected, removed and brought back; the patient's paper shows only the corrected entry; the administrator sees the history."
     },
     {
       "edition": "server",
@@ -41,10 +41,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Server-Windows-1.0.0.bankupdate",
-      "sha256": "eeb1ea7c3f68bba03ca8e741bef3d44a2d56402faa79ab264df61b7fec7a9d3c",
-      "size": 14662339,
-      "built": "2026-11-22",
-      "notes": "1.0.0 re-issued: the Typist, attach and type a consultation's documents, and every clinic document printed with or without letterhead, saved as PDF and sent by WhatsApp or e-mail from any computer."
+      "sha256": "b0e4c44a069d72ce8f0250d47f7edb6aafa721defdeec780a1e125b9e36bac31",
+      "size": 14732936,
+      "built": "2026-11-30",
+      "notes": "1.0.0 re-issued: free editing - every entry may be given the day and time it was done, and corrected, removed and brought back; the patient's paper shows only the corrected entry; the administrator sees the history."
     },
     {
       "edition": "offline",
@@ -52,10 +52,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Windows-1.0.0.bankupdate",
-      "sha256": "8590fc2aeb15c5ad8dc543bfa3c1eeb5442e5c0410f4adcdd7daef96260c7168",
-      "size": 14625920,
-      "built": "2026-11-22",
-      "notes": "1.0.0 re-issued: the Typist, attach and type a consultation's documents, and every clinic document printed with or without letterhead, saved as PDF and sent by WhatsApp or e-mail from any computer."
+      "sha256": "4bb8f6d20c587872159a4e6a665bb95b7577694ac67685f844414e75e6dcc1e9",
+      "size": 14709310,
+      "built": "2026-11-30",
+      "notes": "1.0.0 re-issued: free editing - every entry may be given the day and time it was done, and corrected, removed and brought back; the patient's paper shows only the corrected entry; the administrator sees the history."
     }
   ]
 }
