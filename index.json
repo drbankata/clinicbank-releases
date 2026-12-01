@@ -1,6 +1,6 @@
 {
   "product": "clinicbank",
-  "published": "2026-11-30",
+  "published": "2026-12-01",
   "entries": [
     {
       "edition": "cloud-server",
@@ -8,10 +8,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Cloud-Server-Windows-1.0.0.bankupdate",
-      "sha256": "6e3022ea6d8bc23abe0044f90492bbbd16ebeb1a455f7a69ad92f296a89daea7",
-      "size": 14977346,
-      "built": "2026-11-30",
-      "notes": "1.0.0 re-issued: dictation - speak instead of typing, prepaid minutes; the Dictate form on lab results, the vitals point and the consultation forms."
+      "sha256": "7d1485ee34a4b00adc944572aa5316de8819f563c6d15c3717f5d6fedf128a8a",
+      "size": 15048707,
+      "built": "2026-12-01",
+      "notes": "1.0.0 re-issued: dictation - speak instead of typing, prepaid minutes; the Dictate form on lab results, vitals, the consultation forms and every other clinic form with three or more readings."
     },
     {
       "edition": "cloud",
@@ -19,10 +19,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Cloud-Windows-1.0.0.bankupdate",
-      "sha256": "ce5c28642bfb30f66ea1fd3cbeaab8c73b2b0dcf4ade0b275e3ad00141f4cc2a",
-      "size": 14914198,
-      "built": "2026-11-30",
-      "notes": "1.0.0 re-issued: dictation - speak instead of typing, prepaid minutes; the Dictate form on lab results, the vitals point and the consultation forms."
+      "sha256": "7975ff58623abc75f016a91297ca1edcf52b00173898461aaa4b6304fec83725",
+      "size": 14982170,
+      "built": "2026-12-01",
+      "notes": "1.0.0 re-issued: dictation - speak instead of typing, prepaid minutes; the Dictate form on lab results, vitals, the consultation forms and every other clinic form with three or more readings."
     },
     {
       "edition": "connected-server",
@@ -30,10 +30,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Connected-Windows-1.0.0.bankupdate",
-      "sha256": "4f368a0b6c61ab731378d876f8a6d1321ab1f7130682c57deaeb567d7b047659",
-      "size": 15002728,
-      "built": "2026-11-30",
-      "notes": "1.0.0 re-issued: dictation - speak instead of typing, prepaid minutes; the Dictate form on lab results, the vitals point and the consultation forms."
+      "sha256": "2b396a5f966a1e22026e163591037ab811aa283765d5b806e535ef74e30b4ef2",
+      "size": 15049773,
+      "built": "2026-12-01",
+      "notes": "1.0.0 re-issued: dictation - speak instead of typing, prepaid minutes; the Dictate form on lab results, vitals, the consultation forms and every other clinic form with three or more readings."
     },
     {
       "edition": "server",
@@ -41,10 +41,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Server-Windows-1.0.0.bankupdate",
-      "sha256": "a6a77401488e79bbb87367012ca93283394cbcd57a40fa830c37dba4da299662",
-      "size": 14884203,
-      "built": "2026-11-30",
-      "notes": "1.0.0 re-issued: dictation - speak instead of typing, prepaid minutes; the Dictate form on lab results, the vitals point and the consultation forms."
+      "sha256": "ca5e49e48c2125ea2f69854599ad85df760f8d65615c601433700e4da4226fcd",
+      "size": 14945400,
+      "built": "2026-12-01",
+      "notes": "1.0.0 re-issued: dictation - speak instead of typing, prepaid minutes; the Dictate form on lab results, vitals, the consultation forms and every other clinic form with three or more readings."
     },
     {
       "edition": "offline",
@@ -52,10 +52,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Windows-1.0.0.bankupdate",
-      "sha256": "e49756bb369ca16d80679d88c71daea20d7730c1021e116e67912e19cfd05431",
-      "size": 14856469,
-      "built": "2026-11-30",
-      "notes": "1.0.0 re-issued: dictation - speak instead of typing, prepaid minutes; the Dictate form on lab results, the vitals point and the consultation forms."
+      "sha256": "4bbe2ce60875f7aa3528958669f866f1dae41cd53db1a21baaaba2aa265df7ee",
+      "size": 14913335,
+      "built": "2026-12-01",
+      "notes": "1.0.0 re-issued: dictation - speak instead of typing, prepaid minutes; the Dictate form on lab results, vitals, the consultation forms and every other clinic form with three or more readings."
     }
   ]
 }
