@@ -8,10 +8,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Cloud-Server-Windows-1.0.0.bankupdate",
-      "sha256": "5816ea8792066f5b3d80bbdbad1b2767b17e3d268a427d92ae86f404460bead9",
-      "size": 15147013,
+      "sha256": "752e09fdc9649a19fadb8b72b99eb630ef94017c6431f19094895eaf91ab89da",
+      "size": 15149193,
       "built": "2026-12-03",
-      "notes": "Re-issued with the fixes of the every-role testing: audit and rights, money and GST, dates and words on prints, clinical safety guards, specialty screens, install and set-up."
+      "notes": "Version 1, final: testing P65 fixes, and three screen faults found by the last re-test (Care consents list, the cardiology report's doctor list and amended report numbers; the set-up test-print buttons)."
     },
     {
       "edition": "cloud",
@@ -19,10 +19,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Cloud-Windows-1.0.0.bankupdate",
-      "sha256": "ad266078036e28cbede5e7414ad1fbb09302c4b9be0e63ad1d8410f4763f16e8",
-      "size": 15112076,
+      "sha256": "34f622290c62ac5e54233f152f3baf52f136aa32077b0cdb3f9e26193f984cce",
+      "size": 15144299,
       "built": "2026-12-03",
-      "notes": "Re-issued with the fixes of the every-role testing: audit and rights, money and GST, dates and words on prints, clinical safety guards, specialty screens, install and set-up."
+      "notes": "Version 1, final: testing P65 fixes, and three screen faults found by the last re-test (Care consents list, the cardiology report's doctor list and amended report numbers; the set-up test-print buttons)."
     },
     {
       "edition": "connected-server",
@@ -30,10 +30,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Connected-Windows-1.0.0.bankupdate",
-      "sha256": "bbdb13c9de35f4143dfdf1f5fe40da00adcf6d321ac1fb1bcdb7c438d8a2c4a4",
-      "size": 15159617,
+      "sha256": "220e5fc2af53b8a639a2c3473d02fe498aed39c4ec4896a81a3f612ceed9b26d",
+      "size": 15159180,
       "built": "2026-12-03",
-      "notes": "Re-issued with the fixes of the every-role testing: audit and rights, money and GST, dates and words on prints, clinical safety guards, specialty screens, install and set-up."
+      "notes": "Version 1, final: testing P65 fixes, and three screen faults found by the last re-test (Care consents list, the cardiology report's doctor list and amended report numbers; the set-up test-print buttons)."
     },
     {
       "edition": "server",
@@ -41,10 +41,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Server-Windows-1.0.0.bankupdate",
-      "sha256": "7b23c58b184bc273f01d94f71b7bbe57ba477319cc72a3c8c84fd64f29f3a11b",
-      "size": 15093021,
+      "sha256": "15d8a34fefb5ed1eab1b500dca72ff799977da4009f4e9a55bca495eca3ab999",
+      "size": 15086765,
       "built": "2026-12-03",
-      "notes": "Re-issued with the fixes of the every-role testing: audit and rights, money and GST, dates and words on prints, clinical safety guards, specialty screens, install and set-up."
+      "notes": "Version 1, final: testing P65 fixes, and three screen faults found by the last re-test (Care consents list, the cardiology report's doctor list and amended report numbers; the set-up test-print buttons)."
     },
     {
       "edition": "offline",
@@ -52,10 +52,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Windows-1.0.0.bankupdate",
-      "sha256": "536ced59e8cc7ad491b0b131ccb21d9b8be44027021a1ed63456a831ff7693b1",
-      "size": 15028854,
+      "sha256": "3e1342f84ab9be9d51926203cfe967cf803d398751b3cd6626a9254dedf4a075",
+      "size": 15029067,
       "built": "2026-12-03",
-      "notes": "Re-issued with the fixes of the every-role testing: audit and rights, money and GST, dates and words on prints, clinical safety guards, specialty screens, install and set-up."
+      "notes": "Version 1, final: testing P65 fixes, and three screen faults found by the last re-test (Care consents list, the cardiology report's doctor list and amended report numbers; the set-up test-print buttons)."
     }
   ]
 }
