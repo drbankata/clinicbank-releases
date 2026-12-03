@@ -1,6 +1,6 @@
 {
   "product": "clinicbank",
-  "published": "2026-12-01",
+  "published": "2026-12-03",
   "entries": [
     {
       "edition": "cloud-server",
@@ -8,10 +8,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Cloud-Server-Windows-1.0.0.bankupdate",
-      "sha256": "7d1485ee34a4b00adc944572aa5316de8819f563c6d15c3717f5d6fedf128a8a",
-      "size": 15048707,
-      "built": "2026-12-01",
-      "notes": "1.0.0 re-issued: dictation - speak instead of typing, prepaid minutes; the Dictate form on lab results, vitals, the consultation forms and every other clinic form with three or more readings."
+      "sha256": "5816ea8792066f5b3d80bbdbad1b2767b17e3d268a427d92ae86f404460bead9",
+      "size": 15147013,
+      "built": "2026-12-03",
+      "notes": "Re-issued with the fixes of the every-role testing: audit and rights, money and GST, dates and words on prints, clinical safety guards, specialty screens, install and set-up."
     },
     {
       "edition": "cloud",
@@ -19,10 +19,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Cloud-Windows-1.0.0.bankupdate",
-      "sha256": "7975ff58623abc75f016a91297ca1edcf52b00173898461aaa4b6304fec83725",
-      "size": 14982170,
-      "built": "2026-12-01",
-      "notes": "1.0.0 re-issued: dictation - speak instead of typing, prepaid minutes; the Dictate form on lab results, vitals, the consultation forms and every other clinic form with three or more readings."
+      "sha256": "ad266078036e28cbede5e7414ad1fbb09302c4b9be0e63ad1d8410f4763f16e8",
+      "size": 15112076,
+      "built": "2026-12-03",
+      "notes": "Re-issued with the fixes of the every-role testing: audit and rights, money and GST, dates and words on prints, clinical safety guards, specialty screens, install and set-up."
     },
     {
       "edition": "connected-server",
@@ -30,10 +30,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Connected-Windows-1.0.0.bankupdate",
-      "sha256": "2b396a5f966a1e22026e163591037ab811aa283765d5b806e535ef74e30b4ef2",
-      "size": 15049773,
-      "built": "2026-12-01",
-      "notes": "1.0.0 re-issued: dictation - speak instead of typing, prepaid minutes; the Dictate form on lab results, vitals, the consultation forms and every other clinic form with three or more readings."
+      "sha256": "bbdb13c9de35f4143dfdf1f5fe40da00adcf6d321ac1fb1bcdb7c438d8a2c4a4",
+      "size": 15159617,
+      "built": "2026-12-03",
+      "notes": "Re-issued with the fixes of the every-role testing: audit and rights, money and GST, dates and words on prints, clinical safety guards, specialty screens, install and set-up."
     },
     {
       "edition": "server",
@@ -41,10 +41,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Server-Windows-1.0.0.bankupdate",
-      "sha256": "ca5e49e48c2125ea2f69854599ad85df760f8d65615c601433700e4da4226fcd",
-      "size": 14945400,
-      "built": "2026-12-01",
-      "notes": "1.0.0 re-issued: dictation - speak instead of typing, prepaid minutes; the Dictate form on lab results, vitals, the consultation forms and every other clinic form with three or more readings."
+      "sha256": "7b23c58b184bc273f01d94f71b7bbe57ba477319cc72a3c8c84fd64f29f3a11b",
+      "size": 15093021,
+      "built": "2026-12-03",
+      "notes": "Re-issued with the fixes of the every-role testing: audit and rights, money and GST, dates and words on prints, clinical safety guards, specialty screens, install and set-up."
     },
     {
       "edition": "offline",
@@ -52,10 +52,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Windows-1.0.0.bankupdate",
-      "sha256": "4bbe2ce60875f7aa3528958669f866f1dae41cd53db1a21baaaba2aa265df7ee",
-      "size": 14913335,
-      "built": "2026-12-01",
-      "notes": "1.0.0 re-issued: dictation - speak instead of typing, prepaid minutes; the Dictate form on lab results, vitals, the consultation forms and every other clinic form with three or more readings."
+      "sha256": "536ced59e8cc7ad491b0b131ccb21d9b8be44027021a1ed63456a831ff7693b1",
+      "size": 15028854,
+      "built": "2026-12-03",
+      "notes": "Re-issued with the fixes of the every-role testing: audit and rights, money and GST, dates and words on prints, clinical safety guards, specialty screens, install and set-up."
     }
   ]
 }
