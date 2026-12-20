@@ -1,6 +1,6 @@
 {
   "product": "clinicbank",
-  "published": "2026-12-20",
+  "published": "2026-12-21",
   "entries": [
     {
       "edition": "cloud-server",
@@ -8,10 +8,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Cloud-Server-Windows-1.0.0.bankupdate",
-      "sha256": "c7b56eb3a86432005b366cab20ac8c428a3b3e51b2f2a4fc3f483fcaabde1eeb",
-      "size": 15201543,
-      "built": "2026-12-20",
-      "notes": "Version 1, re-issued 2026-12-20: the Connected program links to TunnelBank with one code, completes the ABHA steps, and makes day-care insurance claims. Corrected records are sent again."
+      "sha256": "45d50dde011a376d26b0a9e9b919d9ed49da1c4a8dfef392367ecda1de77f522",
+      "size": 15206760,
+      "built": "2026-12-21",
+      "notes": "1.0.0 re-issued: TunnelBank step 4 with the privacy check for restricted words, the ABHA page opened by its link, and Send again only where something can go out."
     },
     {
       "edition": "cloud",
@@ -19,10 +19,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Cloud-Windows-1.0.0.bankupdate",
-      "sha256": "f40a0db2ae83232de1b52bebd07ff1d782dc50159c42c921d4d1a411322715ed",
-      "size": 15150098,
-      "built": "2026-12-20",
-      "notes": "Version 1, re-issued 2026-12-20: the Connected program links to TunnelBank with one code, completes the ABHA steps, and makes day-care insurance claims. Corrected records are sent again."
+      "sha256": "1b5fdbe817b9e44022c3eb557cea05f07bb32168602e417aea782dd57ed55bcc",
+      "size": 15136976,
+      "built": "2026-12-21",
+      "notes": "1.0.0 re-issued: TunnelBank step 4 with the privacy check for restricted words, the ABHA page opened by its link, and Send again only where something can go out."
     },
     {
       "edition": "connected-server",
@@ -30,10 +30,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Connected-Windows-1.0.0.bankupdate",
-      "sha256": "95472b9d6d3e073245d11da4930418c662ee2f9eee199520ef2385e595ca7d94",
-      "size": 15343183,
-      "built": "2026-12-20",
-      "notes": "Version 1, re-issued 2026-12-20: the Connected program links to TunnelBank with one code, completes the ABHA steps, and makes day-care insurance claims. Corrected records are sent again."
+      "sha256": "2e294ea4e1ae572d47e3c24a447676605cb084971e41799a2a026233d5101251",
+      "size": 15346926,
+      "built": "2026-12-21",
+      "notes": "1.0.0 re-issued: TunnelBank step 4 with the privacy check for restricted words, the ABHA page opened by its link, and Send again only where something can go out."
     },
     {
       "edition": "server",
@@ -41,10 +41,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Server-Windows-1.0.0.bankupdate",
-      "sha256": "f579b7543460260a63f99125d31399d344498a9782bfd35a8fcdc1ecbd122fb4",
-      "size": 15121562,
-      "built": "2026-12-20",
-      "notes": "Version 1, re-issued 2026-12-20: the Connected program links to TunnelBank with one code, completes the ABHA steps, and makes day-care insurance claims. Corrected records are sent again."
+      "sha256": "9052bb66680de43421e4ab71887c9199f182d35065dd633e6c5c06a84dcb7f99",
+      "size": 15126245,
+      "built": "2026-12-21",
+      "notes": "1.0.0 re-issued: TunnelBank step 4 with the privacy check for restricted words, the ABHA page opened by its link, and Send again only where something can go out."
     },
     {
       "edition": "offline",
@@ -52,10 +52,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Windows-1.0.0.bankupdate",
-      "sha256": "b8ba36fa2ca834de09d45e8074b39e073c134935c67ebfeb9009808a1cce46f1",
-      "size": 15073692,
-      "built": "2026-12-20",
-      "notes": "Version 1, re-issued 2026-12-20: the Connected program links to TunnelBank with one code, completes the ABHA steps, and makes day-care insurance claims. Corrected records are sent again."
+      "sha256": "0cc2fa196b1e198a23022a375151e8eea37091ec1762d9434a94c5b968dc9a4a",
+      "size": 15076487,
+      "built": "2026-12-21",
+      "notes": "1.0.0 re-issued: TunnelBank step 4 with the privacy check for restricted words, the ABHA page opened by its link, and Send again only where something can go out."
     }
   ]
 }
