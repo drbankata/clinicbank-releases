@@ -8,10 +8,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Cloud-Server-Windows-1.0.0.bankupdate",
-      "sha256": "45d50dde011a376d26b0a9e9b919d9ed49da1c4a8dfef392367ecda1de77f522",
-      "size": 15206760,
+      "sha256": "5019c47f440fcc325b09fb7287e87c30a5898bc7607440e3815570246d412920",
+      "size": 15187000,
       "built": "2026-12-21",
-      "notes": "1.0.0 re-issued: TunnelBank step 4 with the privacy check for restricted words, the ABHA page opened by its link, and Send again only where something can go out."
+      "notes": "Re-issued 2026-12-21: through TunnelBank, a record sent before the patient had an ABHA is linked by itself as soon as the ABHA is linked."
     },
     {
       "edition": "cloud",
@@ -19,10 +19,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Cloud-Windows-1.0.0.bankupdate",
-      "sha256": "1b5fdbe817b9e44022c3eb557cea05f07bb32168602e417aea782dd57ed55bcc",
-      "size": 15136976,
+      "sha256": "358d65d98a132d4f46da6a435175daa1a813efacbaceaf397dba9a478df13a12",
+      "size": 15137620,
       "built": "2026-12-21",
-      "notes": "1.0.0 re-issued: TunnelBank step 4 with the privacy check for restricted words, the ABHA page opened by its link, and Send again only where something can go out."
+      "notes": "Re-issued 2026-12-21: through TunnelBank, a record sent before the patient had an ABHA is linked by itself as soon as the ABHA is linked."
     },
     {
       "edition": "connected-server",
@@ -30,10 +30,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Connected-Windows-1.0.0.bankupdate",
-      "sha256": "2e294ea4e1ae572d47e3c24a447676605cb084971e41799a2a026233d5101251",
-      "size": 15346926,
+      "sha256": "ae74874d7b886658947d5d66e6d6061e3753417dd614208879135603e93db4a9",
+      "size": 15343447,
       "built": "2026-12-21",
-      "notes": "1.0.0 re-issued: TunnelBank step 4 with the privacy check for restricted words, the ABHA page opened by its link, and Send again only where something can go out."
+      "notes": "Re-issued 2026-12-21: through TunnelBank, a record sent before the patient had an ABHA is linked by itself as soon as the ABHA is linked."
     },
     {
       "edition": "server",
@@ -41,10 +41,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Server-Windows-1.0.0.bankupdate",
-      "sha256": "9052bb66680de43421e4ab71887c9199f182d35065dd633e6c5c06a84dcb7f99",
-      "size": 15126245,
+      "sha256": "a667c450ebd05a981994e7b11d6484a6b9628c75b93c86fdf1ad97d77ace504d",
+      "size": 15123025,
       "built": "2026-12-21",
-      "notes": "1.0.0 re-issued: TunnelBank step 4 with the privacy check for restricted words, the ABHA page opened by its link, and Send again only where something can go out."
+      "notes": "Re-issued 2026-12-21: through TunnelBank, a record sent before the patient had an ABHA is linked by itself as soon as the ABHA is linked."
     },
     {
       "edition": "offline",
@@ -52,10 +52,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Windows-1.0.0.bankupdate",
-      "sha256": "0cc2fa196b1e198a23022a375151e8eea37091ec1762d9434a94c5b968dc9a4a",
-      "size": 15076487,
+      "sha256": "46be16ae21d1a678eaea5c6eed9dc035b6ab0cca2ced9682ed3d0af3e70dbad8",
+      "size": 15076996,
       "built": "2026-12-21",
-      "notes": "1.0.0 re-issued: TunnelBank step 4 with the privacy check for restricted words, the ABHA page opened by its link, and Send again only where something can go out."
+      "notes": "Re-issued 2026-12-21: through TunnelBank, a record sent before the patient had an ABHA is linked by itself as soon as the ABHA is linked."
     }
   ]
 }
