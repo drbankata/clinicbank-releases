@@ -1,6 +1,6 @@
 {
   "product": "clinicbank",
-  "published": "2026-12-21",
+  "published": "2026-12-22",
   "entries": [
     {
       "edition": "cloud-server",
@@ -8,10 +8,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Cloud-Server-Windows-1.0.0.bankupdate",
-      "sha256": "5139449ff4abd4bb1bc413092f796024b296578835534f8d94ea579983397dc0",
-      "size": 15217989,
-      "built": "2026-12-21",
-      "notes": "Re-issued 2026-12-21: through TunnelBank, a document that was cancelled or may not leave the clinic is taken back before the patient's ABHA goes there, also when the answer to its sending was lost."
+      "sha256": "5a7640b4f72976c1ce6b7ef5e6cfb778cb8900281915e8622b2b70adbfad3b19",
+      "size": 15218611,
+      "built": "2026-12-22",
+      "notes": "A consultation with a mental-health diagnosis is restricted and stays in the clinic; its day-care claim goes to the payer on paper. A record sent to TunnelBank before is taken back."
     },
     {
       "edition": "cloud",
@@ -19,10 +19,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Cloud-Windows-1.0.0.bankupdate",
-      "sha256": "1dcbf946b5cda9a3c5a50b3fed003d1573e50ef2165f9cdd0d50f8131aafee98",
-      "size": 15150143,
-      "built": "2026-12-21",
-      "notes": "Re-issued 2026-12-21: through TunnelBank, a document that was cancelled or may not leave the clinic is taken back before the patient's ABHA goes there, also when the answer to its sending was lost."
+      "sha256": "519a41f40b0d2c68cfebdb3e5fc84154738fb760d0b2c215430fb86efd77cd85",
+      "size": 15143805,
+      "built": "2026-12-22",
+      "notes": "A consultation with a mental-health diagnosis is restricted and stays in the clinic; its day-care claim goes to the payer on paper. A record sent to TunnelBank before is taken back."
     },
     {
       "edition": "connected-server",
@@ -30,10 +30,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Connected-Windows-1.0.0.bankupdate",
-      "sha256": "85f24b026edb44b598bbd68ed1e7c3d0d216b1b830b9b8ce511a95a01248a931",
-      "size": 15348169,
-      "built": "2026-12-21",
-      "notes": "Re-issued 2026-12-21: through TunnelBank, a document that was cancelled or may not leave the clinic is taken back before the patient's ABHA goes there, also when the answer to its sending was lost."
+      "sha256": "93e8844cb6eb89e6fdadc475ecca4a7881d0e9dd47ad73d97a20a3e7c1e9cd49",
+      "size": 15356843,
+      "built": "2026-12-22",
+      "notes": "A consultation with a mental-health diagnosis is restricted and stays in the clinic; its day-care claim goes to the payer on paper. A record sent to TunnelBank before is taken back."
     },
     {
       "edition": "server",
@@ -41,10 +41,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Server-Windows-1.0.0.bankupdate",
-      "sha256": "af359133e0670aab42cc6ab35031620aa71d63762bbef104e9b4ec28f07609af",
-      "size": 15108759,
-      "built": "2026-12-21",
-      "notes": "Re-issued 2026-12-21: through TunnelBank, a document that was cancelled or may not leave the clinic is taken back before the patient's ABHA goes there, also when the answer to its sending was lost."
+      "sha256": "598648228df06ce650e455da3c1adf8d5f230055dfd6869bd1a77323ac73ef79",
+      "size": 15131477,
+      "built": "2026-12-22",
+      "notes": "A consultation with a mental-health diagnosis is restricted and stays in the clinic; its day-care claim goes to the payer on paper. A record sent to TunnelBank before is taken back."
     },
     {
       "edition": "offline",
@@ -52,10 +52,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Windows-1.0.0.bankupdate",
-      "sha256": "fb743d26a2f21e2bff46bcd9434f85831fadcc348406e7e91622d515e3c68b28",
-      "size": 15091575,
-      "built": "2026-12-21",
-      "notes": "Re-issued 2026-12-21: through TunnelBank, a document that was cancelled or may not leave the clinic is taken back before the patient's ABHA goes there, also when the answer to its sending was lost."
+      "sha256": "f139e31db7644eeda0b576ee057435d15eb8b1ce0f9dddfcc0de65a2627992bb",
+      "size": 15103003,
+      "built": "2026-12-22",
+      "notes": "A consultation with a mental-health diagnosis is restricted and stays in the clinic; its day-care claim goes to the payer on paper. A record sent to TunnelBank before is taken back."
     }
   ]
 }
