@@ -1,6 +1,6 @@
 {
   "product": "clinicbank",
-  "published": "2026-12-22",
+  "published": "2026-12-24",
   "entries": [
     {
       "edition": "cloud-server",
@@ -8,10 +8,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Cloud-Server-Windows-1.0.0.bankupdate",
-      "sha256": "5a7640b4f72976c1ce6b7ef5e6cfb778cb8900281915e8622b2b70adbfad3b19",
-      "size": 15218611,
-      "built": "2026-12-22",
-      "notes": "A consultation with a mental-health diagnosis is restricted and stays in the clinic; its day-care claim goes to the payer on paper. A record sent to TunnelBank before is taken back."
+      "sha256": "49348607140744357e5b4046434074626b85e3a53eadf8b457b22d1d3c5d0bf7",
+      "size": 15202533,
+      "built": "2026-12-24",
+      "notes": "Re-issue of 1.0.0: in the Connected program, the claim form for TunnelBank says when the bill lines do not add up to the amount asked for, with the sum and the difference. It only tells and stops nothing: a discount on the bill makes them differ rightly. Nothing else changes."
     },
     {
       "edition": "cloud",
@@ -19,10 +19,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Cloud-Windows-1.0.0.bankupdate",
-      "sha256": "519a41f40b0d2c68cfebdb3e5fc84154738fb760d0b2c215430fb86efd77cd85",
-      "size": 15143805,
-      "built": "2026-12-22",
-      "notes": "A consultation with a mental-health diagnosis is restricted and stays in the clinic; its day-care claim goes to the payer on paper. A record sent to TunnelBank before is taken back."
+      "sha256": "b0304cda9488db6d12e69b9c8bd3cbe3a0f7c3a975f4f4a0af3f68d3ca4a0698",
+      "size": 15155611,
+      "built": "2026-12-24",
+      "notes": "Re-issue of 1.0.0: in the Connected program, the claim form for TunnelBank says when the bill lines do not add up to the amount asked for, with the sum and the difference. It only tells and stops nothing: a discount on the bill makes them differ rightly. Nothing else changes."
     },
     {
       "edition": "connected-server",
@@ -30,10 +30,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Connected-Windows-1.0.0.bankupdate",
-      "sha256": "93e8844cb6eb89e6fdadc475ecca4a7881d0e9dd47ad73d97a20a3e7c1e9cd49",
-      "size": 15356843,
-      "built": "2026-12-22",
-      "notes": "A consultation with a mental-health diagnosis is restricted and stays in the clinic; its day-care claim goes to the payer on paper. A record sent to TunnelBank before is taken back."
+      "sha256": "92a0fca7c120dccbf8575371728a072ae5a21093a529168fe8abb39a544dacf6",
+      "size": 15373097,
+      "built": "2026-12-24",
+      "notes": "Re-issue of 1.0.0: in the Connected program, the claim form for TunnelBank says when the bill lines do not add up to the amount asked for, with the sum and the difference. It only tells and stops nothing: a discount on the bill makes them differ rightly. Nothing else changes."
     },
     {
       "edition": "server",
@@ -41,10 +41,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Server-Windows-1.0.0.bankupdate",
-      "sha256": "598648228df06ce650e455da3c1adf8d5f230055dfd6869bd1a77323ac73ef79",
-      "size": 15131477,
-      "built": "2026-12-22",
-      "notes": "A consultation with a mental-health diagnosis is restricted and stays in the clinic; its day-care claim goes to the payer on paper. A record sent to TunnelBank before is taken back."
+      "sha256": "0e1b02a166d47e86c51ab7d57fb81d78669d4c3716e19c372a4be512c8ca0797",
+      "size": 15129865,
+      "built": "2026-12-24",
+      "notes": "Re-issue of 1.0.0: in the Connected program, the claim form for TunnelBank says when the bill lines do not add up to the amount asked for, with the sum and the difference. It only tells and stops nothing: a discount on the bill makes them differ rightly. Nothing else changes."
     },
     {
       "edition": "offline",
@@ -52,10 +52,10 @@
       "arch": "amd64",
       "version": "1.0.0",
       "file": "Clinicbank-Windows-1.0.0.bankupdate",
-      "sha256": "f139e31db7644eeda0b576ee057435d15eb8b1ce0f9dddfcc0de65a2627992bb",
-      "size": 15103003,
-      "built": "2026-12-22",
-      "notes": "A consultation with a mental-health diagnosis is restricted and stays in the clinic; its day-care claim goes to the payer on paper. A record sent to TunnelBank before is taken back."
+      "sha256": "4ed9c5ec2e70c1d13d2e4d326a24c262b443a6db26ebd4238f6179e74517d949",
+      "size": 15076461,
+      "built": "2026-12-24",
+      "notes": "Re-issue of 1.0.0: in the Connected program, the claim form for TunnelBank says when the bill lines do not add up to the amount asked for, with the sum and the difference. It only tells and stops nothing: a discount on the bill makes them differ rightly. Nothing else changes."
     }
   ]
 }
